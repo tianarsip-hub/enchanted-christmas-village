@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Enchanted Christmas Village</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Snow Animation -->
+    <div id="snow-container"></div>
+
+    <div id="shooting-stars"></div>
+
+    <!-- Opening Section -->
+    <section class="opening">
+
+        <div class="aurora"></div>
+        <div class="clouds"></div>
+        <div class="stars"></div>
+
+        <div class="santa-flight" aria-hidden="true">
+            <img src="assets/images/santa-sleigh.png"
+                 alt=""
+                 class="santa-image">
+        </div>
+
+        <div class="welcome-content">
+
+            <p class="subtitle">Welcome to</p>
+
+            <h1>Enchanted Christmas Village</h1>
+
+            <p class="description">
+                A magical Christmas world awaits you.
+            </p>
+
+            <button id="enter-btn">
+                Enter Christmas Village
+            </button>
+
+            <!-- Sound Invitation -->
+            <div class="sound-guide">
+
+                <button id="enable-sound" class="sound-btn">
+                    🔔 Enable Sound
+                </button>
+
+                <p class="sound-hint">
+                    Turn on the sound to experience the magic of Christmas.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Christmas Village Section -->
+    <section class="village" id="village">
+
+        <div class="aurora"></div>
+        <div class="clouds"></div>
+        <div class="stars"></div>
+
+        <div class="village-content">
+
+            <p class="village-subtitle">
+                Welcome to the
+            </p>
+
+            <h2>Christmas Village</h2>
+
+            <p class="village-description">
+                Explore a magical village filled with Christmas joy.
+            </p>
+
+            <!-- Christmas Menu -->
+            <div class="village-menu">
+
+                <button id="melody-btn">
+                    <span class="menu-icon">🎵</span>
+                    Christmas Melody
+                </button>
+
+                <button id="letter-btn" disabled>
+                    <span class="menu-icon">💌</span>
+                    Christmas Letter
+                </button>
+
+                <button id="gift-btn" disabled>
+                    <span class="menu-icon">🎁</span>
+                    Mystery Gift
+                </button>
+
+            </div>
+
+            <!-- Back Button -->
+            <button id="back-btn">
+                Back to Opening
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Christmas Melody Audio -->
+    <audio id="christmas-audio" loop preload="none">
+        <source src="assets/audio/christmas-melody.mp3"
+                type="audio/mpeg">
+    </audio>
+
+    <!-- Christmas Bells -->
+    <audio id="bells-audio" loop preload="none">
+        <source src="assets/audio/christmas-bells.mp3"
+                type="audio/mpeg">
+    </audio>
+
+    <!-- Winter Wind -->
+    <audio id="wind-audio" loop preload="none">
+        <source src="assets/audio/winter-wind.mp3"
+                type="audio/mpeg">
+    </audio>
+
+    <!-- Christmas Letter -->
+    <div id="letter-overlay" class="letter-overlay">
+
+        <div class="letter-container">
+
+            <button id="close-letter">✕</button>
+
+            <!-- Envelope -->
+            <div class="envelope">
+
+                <div class="envelope-flap"></div>
+
+                <div class="envelope-seal">
+                    ⭐
+                </div>
+
+            </div>
+
+            <!-- Letter Paper -->
+            <div class="letter-paper">
+
+                <h2>Selamat Natal Graciaa wkkwkwkw! 🎄</h2>
+
+                <p>
+                    Gimanaaa? ga expect kau kan kkwkwkkwkkwkw.
+                    Merry Christmas yakk semoga Natal tahun ini membawa banyak kebahagiaan,
+                    kedamaian, dan hal-hal baik buatmu.
+                </p>
+
+                <P>
+                    Semoga apa yang sedang kau usahakan bisa berjalan
+                    lancar, dan semoga di tahun yang baru nanti ada
+                    banyak hal menyenangkan yang menunggumu.
+                </P>
+
+                <P>
+                    Oh iya, akhir-akhir ini aku ngerasa senang gitu
+                    kita jadi lebih sering chatan juga wkkwkw.
+                    Bahas ini itu sana sini kadang gila juga wkkwkwkw.
+                    Ternyata seru juga bisa kenal kau lebih jauh wkwkwk.
+                </P>
+
+                <P>
+                    Aku bikin sesuatu yang kecil ini buatmu,
+                    yang kemarin kubilang buat some friend kkwkwk.
+                    Semoga kau suka, yaa orang tuaa!
+                </P>
+
+                <p class="letter-ending">
+                    <strong>Merry Christmas orang tua wkwkwkkw!</strong>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Mystery Gift Overlay -->
+    <div id="gift-overlay" class="gift-overlay">
+
+        <div class="gift-container">
+
+            <button id="close-gift" class="close-gift">
+                &times;
+            </button>
+
+        <!-- Gift Box -->
+            <div class="gift-box">
+                <div class="gift-lid"></div>
+                <div class="gift-body"></div>
+                <div class="gift-ribbon"></div>
+            </div>
+
+        <!-- Secret Message -->
+            <div class="gift-message">
+
+                <h2>One More Thing...</h2>
+
+                <p>
+                    Nahhh ini yang bagian agak beresikonya hehehhe
+                    Sebenernya dari awal ini aku bikin pure buat hadiah Natal buat kau kok wkwkwk.
+                    Cuma pas lagi bikin ini, aku kepikiran satu hal.
+                </p>
+
+                <p>
+                    Kayakk akhir-akhir ini aku ngerasa senang kita jadi lebih sering chatan.
+                    Apalagi pas kau kirim cover O Holy Night itu wkwkwkkww...
+                    Ternyata seru juga bisa kenal kau lebih jauh wkwkwk.
+                </p>
+
+                <p>
+                    Terus aku sadar kalau aku mulai ada interest ke kau.
+                    Cuma yaa, bingung juga mau ngomongnya gimana dan kapan, apalagi kita uda kawan yaa wkwkwk.
+                    Jadi daripada nanti bingung sendiri, yaudah sekalian aja aku ngomong lewat sini.
+                </p>
+
+                <p>
+                    Jujur, pas bikin ini aku malah lebih takut kalau nantinya kita jadi canggung atau malah jadi asing.
+                    Tapi di sisi lain, aku juga penasaran gimana kalau aku coba kenal kau lebih dekat lagi.
+                    Bukan penasaran sih tapi lebih tepatnya aku mau coba ngedeketin kauu kalau bolehhh sih...
+                </p>
+
+                <p>So, here's my little question…</p>
+                
+                <h3 class="gift-question">
+                    Would it be okay if I tried to get a little closer to you?
+                </h3>
+
+                <p>
+                    Kalau semisalnya emang ga bisa, aku gapapa kok.
+                    Kita tetep temenan aja kaya biasa ya orang tua.
+                    Jangan jadi asing please wkwkwk, just let it flow.
+                    Biar ga canggung juga kalau jadi naik gunung itu wkwkwk.
+                </p>
+
+                <p>
+                     Sama satu hal lagi, kalau boleh jangan cerita ke siapa-siapa dulu yaa.
+                    Aku malu wkwkwk.
+                </p>
+
+                <!-- Answer Buttons -->
+                <div class="gift-answers">
+
+                    <button id="answer-yes" class="answer-btn answer-yes">
+                        Yes, I'd like that ⭐
+                    </button>
+
+                    <button id="answer-no" class="answer-btn answer-no">
+                        Let's stay friends 😊
+                    </button>
+
+                </div>
+
+                <!-- Final Response -->
+                <div id="gift-response" class="gift-response">
+
+                    <h3 id="response-title"></h3>
+
+                    <p id="response-text"></p>
+
+                </div>
+
+                <p class="answer-note">
+                    Jawaban yang kau pilih bakal langsung terkirim ke aku yaa wkwkwk.
+                </p>
+
+                <p class="answer-note">
+                    Tapi aku mau juga sih tau jawaban mu apa dan alasan serta reaksi mu kwkwkwkw,
+                    jadi kalau bisa chat aku apapun jawaban mu ituu...
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
